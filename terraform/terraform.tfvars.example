@@ -1,0 +1,27 @@
+# Project Configuration
+project_name = "rs-db-terraform"
+environment  = "dev"
+aws_region   = "us-east-1"
+
+# VPC Configuration
+create_vpc = true
+vpc_cidr   = "10.0.0.0/16"
+
+# PostgreSQL Configuration
+enable_postgres            = true
+postgres_instance_class    = "db.t3.micro"
+postgres_allocated_storage = 20
+postgres_db_name          = "testdb"
+postgres_username         = "postgres"
+postgres_password         = "change-me-in-production"
+
+# MySQL Configuration
+enable_mysql            = false
+mysql_instance_class    = "db.t3.micro"
+mysql_allocated_storage = 20
+mysql_db_name          = "testdb"
+mysql_username         = "root"
+mysql_password         = "change-me-in-production"
+
+# General
+skip_final_snapshot = true
