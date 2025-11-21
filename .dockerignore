@@ -1,0 +1,30 @@
+# Git
+.git
+.gitignore
+
+# Rust build artifacts
+target
+debug
+**/*.rs.bk
+*.pdb
+
+# Mutation testing
+**/mutants.out*/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Documentation
+README.md
+LICENSE
+
+# CI/CD
+.github/
